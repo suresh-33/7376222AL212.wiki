@@ -20,3 +20,5 @@ Created a server
 ![server ](https://github.com/suresh-33/7376222AL212/assets/119475343/a710efe8-adb1-411d-b097-d023c90f10e5)
 Finished server side work and connect with Database
 ![app server](https://github.com/suresh-33/7376222AL212/assets/119475343/ed5a41e4-3cf8-4f0f-b03a-4e256127c463)
+Downloaded and installed Postman
+![postman](https://github.com/suresh-33/7376222AL212/assets/119475343/20f6271f-68a6-43d4-a00e-4c7f4e934489)
