@@ -24,3 +24,6 @@ Downloaded and installed Postman
 ![postman](https://github.com/suresh-33/7376222AL212/assets/119475343/20f6271f-68a6-43d4-a00e-4c7f4e934489)
 Successfully connected server to postman
 ![connected postman](https://github.com/suresh-33/7376222AL212/assets/119475343/d57d8fba-700a-4d4a-a25f-fa4f01975abf)
+Transferred the data 
+
+![Transfer the data using postman](https://github.com/suresh-33/7376222AL212/assets/119475343/ae26b79d-9faa-464d-9029-760e2175c54f)
