@@ -1,0 +1,14 @@
+Welcome to the 7376222AL212 wiki!
+Downloaded Nodejs
+![Capture](https://github.com/suresh-33/7376222AL212/assets/119475343/b2a5b850-b8f2-415a-ac2d-9e844797e29f)
+To printed Hello World
+
+![Hello world](https://github.com/suresh-33/7376222AL212/assets/119475343/47047498-2420-4c59-b048-fc6fc8a70a62)
+Created Angular UI
+![angular](https://github.com/suresh-33/7376222AL212/assets/119475343/ac9e81fc-5b01-4764-98ca-3d9dbed1bf1f)
+
+![angular UI](https://github.com/suresh-33/7376222AL212/assets/119475343/b5536b49-a350-44e0-89e9-7ef767c54875)
+![ANGULAR 3](https://github.com/suresh-33/7376222AL212/assets/119475343/7ed8734a-4de8-4c7c-bdb3-b870f70a3ce1)
+Express 
+
+![Express](https://github.com/suresh-33/7376222AL212/assets/119475343/6fab28f5-c411-4f7c-822f-092ba2dc0f38)
