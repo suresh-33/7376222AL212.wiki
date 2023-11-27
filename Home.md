@@ -14,3 +14,5 @@ Express
 ![Express](https://github.com/suresh-33/7376222AL212/assets/119475343/6fab28f5-c411-4f7c-822f-092ba2dc0f38)
 MongoDB Download completed 
 ![MandoDB](https://github.com/suresh-33/7376222AL212/assets/119475343/7822f1dc-0e6a-4e3e-948a-ee030cc8d9e3)
+Inserted data in MongoDB
+![MongoDB 1](https://github.com/suresh-33/7376222AL212/assets/119475343/42994bea-c519-4425-84cd-645b70b52d6c)
